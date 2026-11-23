@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mono Gastos</string>
+
+    <!-- Navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_transactions">Gastos</string>
+    <string name="nav_budgets">Presupuestos</string>
+    <string name="settings">Ajustes</string>
+    <string name="back">Volver</string>
+    <string name="previous_period">Período anterior</string>
+    <string name="next_period">Período siguiente</string>
+    <string name="previous_month">Mes anterior</string>
+    <string name="next_month">Mes siguiente</string>
+
+    <!-- Acciones comunes -->
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="accept">Aceptar</string>
+    <string name="delete">Eliminar</string>
+    <string name="undo">Deshacer</string>
+    <string name="replace">Reemplazar</string>
+    <string name="start">Empezar</string>
+    <string name="see_all">Ver todo</string>
+    <string name="all_f">Todas</string>
+
+    <!-- Campos -->
+    <string name="name">Nombre</string>
+    <string name="name_required">Ingresá un nombre</string>
+    <string name="amount">Monto</string>
+    <string name="invalid_amount">Ingresá un monto válido</string>
+    <string name="date">Fecha</string>
+    <string name="pick_date">Elegir fecha</string>
+    <string name="note">Nota (opcional)</string>
+    <string name="category">Categoría</string>
+    <string name="categories">Categorías</string>
+    <string name="color">Color</string>
+    <string name="icon">Ícono</string>
+    <string name="currency">Moneda</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">¡Hola! Soy el Mono</string>
+    <string name="onboarding_subtitle">Te ayudo a anotar tus gastos y a ver en qué se te va la plata, por día, semana, mes y año.</string>
+
+    <!-- Períodos -->
+    <string name="period_day">Día</string>
+    <string name="period_week">Semana</string>
+    <string name="period_month">Mes</string>
+    <string name="period_year">Año</string>
+    <string name="you_spent">Gastaste</string>
+    <string name="per_day">%1$s por día</string>
+    <string name="chart_average">prom.</string>
+    <string name="chart_max">Mayor gasto</string>
+    <string name="compare_same_stretch">mismo tramo anterior</string>
+    <plurals name="expense_count">
+        <item quantity="one">%1$d gasto</item>
+        <item quantity="other">%1$d gastos</item>
+    </plurals>
+    <string name="change_up">▲ %1$d %% vs. %2$s</string>
+    <string name="change_down">▼ %1$d %% vs. %2$s</string>
+    <string name="change_same">Igual que %1$s</string>
+    <string name="compare_day">día anterior</string>
+    <string name="compare_week">semana anterior</string>
+    <string name="compare_month">mes anterior</string>
+    <string name="compare_year">año anterior</string>
+
+    <!-- Inicio -->
+    <string name="by_category">Por categoría</string>
+    <string name="see_more">Ver %1$d más</string>
+    <string name="see_less">Ver menos</string>
+    <string name="recent_transactions">Últimos gastos</string>
+    <string name="no_transactions_yet">Cuando cargues gastos van a aparecer acá.</string>
+    <string name="no_category">Sin categoría</string>
+
+    <string name="tip_empty">Todavía no cargaste gastos. ¡Anotá el primero con +!</string>
+    <string name="tip_budget_exceeded">¡Uy! Te pasaste de un presupuesto.</string>
+    <string name="tip_spending_more">Gastás más que en el período anterior.</string>
+    <string name="tip_spending_less">¡Muy bien! Gastás menos que antes.</string>
+    <string name="tip_no_history">Todavía no hay período anterior para comparar.</string>
+    <string name="tip_steady">Vas parejo con el período anterior.</string>
+    <string name="tip_budget_warning">Ojo: estás cerca del límite de un presupuesto.</string>
+
+    <!-- Movimientos -->
+    <string name="add_transaction">Agregar gasto</string>
+    <string name="add_expense_short">Gasto</string>
+    <string name="search">Buscar</string>
+    <string name="close_search">Cerrar búsqueda</string>
+    <string name="today">Hoy</string>
+    <string name="yesterday">Ayer</string>
+    <string name="other_date">Otra fecha</string>
+    <string name="new_transaction">Nuevo gasto</string>
+    <string name="edit_transaction">Editar gasto</string>
+    <string name="search_hint">Buscar por nota o categoría</string>
+    <string name="transaction_deleted">Gasto eliminado</string>
+    <string name="delete_transaction_title">¿Eliminar gasto?</string>
+    <string name="delete_transaction_message">Esta acción no se puede deshacer.</string>
+    <string name="no_transactions_title">Sin gastos</string>
+    <string name="no_transactions_message">No hay gastos en este período. Tocá + para agregar uno.</string>
+    <string name="no_results_title">Sin resultados</string>
+    <string name="no_results_message">Ningún gasto coincide con los filtros.</string>
+
+    <!-- Presupuestos -->
+    <string name="new_budget">Nuevo presupuesto</string>
+    <string name="edit_budget">Editar presupuesto</string>
+    <string name="monthly_limit">Límite mensual</string>
+    <string name="budgets_spent">Gastado</string>
+    <string name="budgets_of_total">de %1$s presupuestados</string>
+    <string name="budget_remaining">Te quedan %1$s</string>
+    <string name="budget_over">Te pasaste por %1$s</string>
+    <string name="budgets_tip_empty">Creá un presupuesto por categoría y yo te aviso cuando te estés acercando al límite.</string>
+    <string name="budgets_tip_exceeded">¡Uy! Hay presupuestos que ya superaste este mes.</string>
+    <string name="budgets_tip_warning">Alguno de tus presupuestos está cerca del límite.</string>
+    <string name="budgets_tip_ok">Vas bien: todos tus presupuestos están en orden.</string>
+
+    <!-- Ajustes -->
+    <string name="currency_note">Solo cambia cómo se muestran los montos; no convierte los importes ya cargados.</string>
+    <string name="appearance">Apariencia</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="dynamic_color">Colores del sistema</string>
+    <string name="dynamic_color_hint">Usa los colores de tu fondo de pantalla (Android 12+).</string>
+    <string name="organize">Organización</string>
+    <string name="new_category">Nueva categoría</string>
+    <string name="edit_category">Editar categoría</string>
+    <string name="data">Datos</string>
+    <string name="export_backup">Exportar backup</string>
+    <string name="export_backup_hint">Guarda todos tus datos en un archivo JSON.</string>
+    <string name="import_backup">Importar backup</string>
+    <string name="import_backup_hint">Restaura tus datos desde un archivo JSON.</string>
+    <string name="export_csv">Exportar gastos (CSV)</string>
+    <string name="export_csv_hint">Para abrir en una planilla de cálculo.</string>
+    <string name="import_confirm_title">¿Reemplazar tus datos?</string>
+    <string name="import_confirm_message">Se van a reemplazar todos tus gastos, categorías y presupuestos actuales por los del backup.</string>
+    <string name="backup_exported">Backup guardado</string>
+    <string name="csv_exported">CSV guardado</string>
+    <string name="backup_imported">Datos restaurados</string>
+    <string name="backup_error">No se pudo completar la operación</string>
+    <string name="version">Versión %1$s</string>
+    <string name="about_tagline">Tus gastos, sin vueltas.</string>
+
+    <!-- Reacciones del mono -->
+    <string name="mascot_expense_saved">¡Gasto anotado!</string>
+    <string name="mascot_budget_exceeded">¡Uy! Te pasaste del presupuesto</string>
+    <string name="mascot_backup_restored">¡Datos recuperados!</string>
+
+    <!-- Escaneo de tickets (Gemini) -->
+    <string name="scan_receipt">Escanear ticket</string>
+    <string name="scan_take_photo">Sacar foto</string>
+    <string name="scan_from_gallery">Elegir de la galería</string>
+    <string name="scan_reading">Leyendo el ticket…</string>
+    <string name="scan_done">Revisá los datos y guardá</string>
+    <string name="scan_not_receipt">No encontré un ticket en esa foto. Probá con otra o cargalo a mano.</string>
+    <string name="scan_error_unreadable">No pude abrir esa foto.</string>
+    <string name="scan_error_offline">Sin conexión: cargalo a mano o probá más tarde.</string>
+    <string name="scan_error_busy">Gemini está saturado ahora. Probá de nuevo en un rato.</string>
+    <string name="scan_error_timeout">Tardó demasiado. Probá de nuevo.</string>
+    <string name="scan_error_rejected">Gemini rechazó la solicitud: falta registrar este dispositivo. El token está en Ajustes, en Inteligencia artificial.</string>
+    <string name="scan_error_quota">Se acabó el cupo gratuito por ahora. Probá más tarde.</string>
+    <string name="scan_error_other">No se pudo leer el ticket.</string>
+    <string name="scan_consent_title">Leer tickets con Gemini</string>
+    <string name="scan_consent_message">La foto del ticket se envía a Gemini (Google) para leerla. No se envía nada más de tus gastos y la foto no se guarda. Podés apagarlo en Ajustes.</string>
+    <string name="scan_consent_accept">Entendido</string>
+    <string name="scan_setting_section">Inteligencia artificial</string>
+    <string name="scan_setting">Escanear tickets con IA</string>
+    <string name="scan_setting_hint">Manda la foto del ticket a Gemini para completar el gasto.</string>
+    <string name="appcheck_title">Registrar este dispositivo</string>
+    <string name="appcheck_hint">Gemini solo responde a dispositivos registrados en App Check. Mostrá el token y registralo una vez en la consola de Firebase.</string>
+    <string name="appcheck_show">Mostrar token</string>
+    <string name="appcheck_copy">Copiar</string>
+    <string name="appcheck_copied">Token copiado</string>
+    <string name="appcheck_open_console">Abrir consola</string>
+    <string name="appcheck_unavailable">No se pudo obtener el token. Revisá la conexión y probá de nuevo.</string>
+    <string name="appcheck_steps">En la consola: App Check, tu app, menú ⋮, tokens de depuración, agregar. Es un secreto: borralo de la consola cuando dejes de usar este dispositivo.</string>
+</resources>
